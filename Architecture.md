@@ -13,6 +13,6 @@
 
 ### FileSystem
 The entities are:
-- [File](https://github.com/bretten/dot-sync/blob/main/src/FileSystem/DotSync.FileSystem.Domain/FileSystems/Entities/DotFile.cs): A file in a file system that is to be synced with the system - it will be pushed to all cloud storages
+- [File](https://github.com/bretten/dot-sync/blob/main/src/FileSystem/DotSync.FileSystem.Domain/FileSystems/Entities/DotFile.cs): A file in a file system - it will be pushed to all cloud storages
 - [StorageLocation](https://github.com/bretten/dot-sync/blob/main/src/FileSystem/DotSync.FileSystem.Domain/FileSystems/Entities/StorageLocation.cs): A storage location. A local storage location represents a storage on the host machine and a cloud storage location (like S3) represents cloud storage
 - [SyncedFile](https://github.com/bretten/dot-sync/blob/main/src/FileSystem/DotSync.FileSystem.Domain/FileSystems/Entities/SyncedFile.cs): A join table entity that represents if a File has been synced to a StorageLocation
