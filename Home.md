@@ -53,3 +53,18 @@ docker compose -f docker-compose.yaml -f docker-compose.demo.yaml down
 ```
 
 The web application will be available at: http://localhost:7040/
+
+### Running the demo
+When you run the demo, it will show a walkthrough wizard on how to seed the db:
+<img width="1270" height="360" alt="image" src="https://github.com/user-attachments/assets/c4559c88-fb21-4b09-b2ee-0303eb959092" />
+
+Initially, there are no files, so go to the **Jobs** page. There will be a description of each job:
+
+<img width="1272" height="331" alt="image" src="https://github.com/user-attachments/assets/8067772d-bdbe-4a08-9614-fd1c6c1baf4c" />
+
+### Jobs
+
+- Scan - Scans for new files to add to the system. If the files are on the host machine's file system (in this case, the container file system), but not in the app, then this will add them to the app.
+- Verify - Verifies existing file integrity by comparing checksum and also adds new files like **Scan**
+- Push - Uploads files in the app to cloud `StorageLocation`s (like S3)
+- Sort - Sorts files in a designated directory by date and moves them to the main storage. This is used to "stage" files copied to the host machine where they can be sorted and then **Scanned** (added to the app)
