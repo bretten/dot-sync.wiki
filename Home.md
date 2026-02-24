@@ -64,7 +64,7 @@ Initially, there are no files, so go to the **Jobs** page. There will be a descr
 
 ### Jobs
 
-- Scan - Scans for new files to add to the system. If the files are on the host machine's file system (in this case, the container file system), but not in the app, then this will add them to the app.
-- Verify - Verifies existing file integrity by comparing checksum and also adds new files like **Scan**
-- Push - Uploads files in the app to cloud `StorageLocation`s (like S3)
-- Sort - Sorts files in a designated directory by date and moves them to the main storage. This is used to "stage" files copied to the host machine where they can be sorted and then **Scanned** (added to the app)
+- **Scan** - Scans for new files to add to the system. If the files are on the host machine's file system (in this case, the container file system), but not in the app, then this will add them to the app.
+- **Verify** - Verifies existing file integrity by comparing checksum and also adds new files like **Scan**
+- **Push** - Uploads files in the app to cloud `StorageLocation`s (like S3)
+- **Sort** - Sorts files in a designated directory by date and moves them to the main storage. This is used to "stage" files copied to the host machine where they can be sorted and then **Scanned** (added to the app)
