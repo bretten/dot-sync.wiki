@@ -56,11 +56,11 @@ The web application will be available at: http://localhost:7040/
 
 ### Running the demo
 When you run the demo, it will show a walkthrough wizard on how to seed the db:
-<img width="1270" height="360" alt="image" src="https://github.com/user-attachments/assets/c4559c88-fb21-4b09-b2ee-0303eb959092" />
+<img width="923" height="250" alt="image" src="https://github.com/user-attachments/assets/c050387c-eadc-47b1-9912-4c991b2b2f49" />
 
 Initially, there are no files, so go to the **Jobs** page. There will be a description of each job:
 
-<img width="1272" height="331" alt="image" src="https://github.com/user-attachments/assets/8067772d-bdbe-4a08-9614-fd1c6c1baf4c" />
+<img width="921" height="226" alt="image" src="https://github.com/user-attachments/assets/fba4e215-608b-4ddb-864c-eead77926132" />
 
 ### Jobs
 
